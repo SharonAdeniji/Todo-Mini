@@ -1,0 +1,111 @@
+button {
+    border: none;
+    background-color: blue;
+    height: 5vh;
+    width: 20%;
+    margin-left: 3%;
+    box-shadow: 4px 4px 7px black;
+    /* margin-right: auto; */
+}
+
+h1 {
+    text-align: center;
+}
+
+#but {
+    border: none;
+    background-color: blue;
+    height: 5vh;
+    width: 20%;
+    /* margin-left: 3%; */
+    box-shadow: 4px 4px 7px black;dedcdx xc 
+    margin-left: 9%;
+    margin-right: 2%;
+}
+
+#but:hover {
+    border: none;
+    background-color: red;
+    height: 5vh;
+    width: 20%;
+    /* margin-left: 3%; */
+    box-shadow: 4px 4px 7px blue;
+}
+
+#body {
+
+    box-shadow: 20px 30px 100px blue;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    height: auto;
+    padding: 7px;
+}
+
+input {
+    height: 7vh;
+    width: 50%;
+    /* text-align: center; */
+    margin-left: 15%;
+    border: none;
+    border-bottom: solid 2px black;
+}
+
+#display {
+    width: 53.6%;
+    height: auto;
+    padding-top: 5px;
+    padding: 15px;
+    margin-top: 10px;
+    color: white;
+    border-radius: 10px;
+    display: block;
+}
+
+@media(max-width:600px) {
+    #body {
+
+        box-shadow: 20px 30px 100px blue;
+        width: 90%;
+
+    }
+
+    #display {
+        width: 90%;
+        height: auto;
+        /* padding-top: 5px; */
+        /* padding: 15px; */
+        margin-top: 10px;
+        color: white;
+        border-radius: 10px;
+        /* display: block; */
+        background-color: aqua;
+    }
+
+    #but {
+        border: none;
+        background-color: blue;
+        height: 5vh;
+        width: 30%;
+        /* margin-left: 3%; */
+        box-shadow: 4px 4px 7px black;
+        margin-top: 10px;
+        /* display: flex; */
+    }
+
+    #but:hover {
+        border: none;
+        background-color: red;
+        height: 5vh;
+        width: 30%;
+        /* margin-left: 3%; */
+        box-shadow: 4px 4px 7px blue;
+        margin-top: 10px;
+
+    }
+
+    input {
+        width: 50%;
+
+    }
+}

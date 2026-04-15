@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="array.css">
+   
+</head>
+  
+<body>
+    <div id="body">
+        <h1>Todo Mini</h1><br><br>
+        <input type="text" placeholder="Add todo" id="userInput">
+        <button onclick="addTodo()" id="button">Add Todo</button><br><br><br>
+        <button onclick="deleteToDo()" id="but">Delete Todo</button>
+        <button onclick="deleteAll()" id="but">Delete All</button>
+        <button onclick="replaceToDo()" id="but">Edit Todo</button>
+
+        <div id="display"></div>
+    </div>
+    <script>
+        // var input =userInput.value
+        var myTodo = []
+        function addTodo() {
+            myTodo.push(userInput.value)
+            show();
+            display.style.backgroundColor = "aqua"
+            display.style.color = "white"
+            display.style.padding = "10px"
+
+        }
+        function deleteToDo() {
+            var deleteTo = prompt("Which Number do You wish to delete")
+            myTodo.splice(deleteTo +1, 1)
+            show();
+            display.style.backgroundColor = "blue"
+            display.style.color = "white"
+            display.style.padding = "10px"
+        }
+        function replaceToDo() {
+            var replaceTo = prompt("Which Number do you wish to Replace")
+            var replaceUnit = prompt("What do you wish to replace it with")
+            myTodo.splice(replaceTo - 1, 1, replaceUnit)
+            show();
+        }
+        function deleteAll() {
+
+            myTodo.splice(0)
+            show();
+        }
+        function show() {
+            display.innerHTML = ""
+            for (var i = 0; i < myTodo.length; i++) {
+                display.innerHTML += `<p>${myTodo[i]}</p>`
+            }
+        }
+        // var myName ="Ade";
+        // var allNames = ["Bola","Kellie","Sharon"]
+        // console.log(allNames[0])
+        // console.log(allNames.length)
+        // console.pop()
+        // allNames.shift()
+        // allNames.push("Ishaya")
+        // console.log (allNames)
+        // var farFromHome =["Isaya","Reggie","Carmen"]
+        // farFromHome.splice(1,1,"Frank")
+        // farFromHomeconsole.log()
+        // farFromHome [1] = "Frank"
+        // delete farFromHome[0]
+        // console.log(farFromHome[0])
+        // display.innerHTML= `
+        // <h1>${farFromHome[0]}</h1>
+        // <h1>${farFromHome[1]}</h1>
+        // <h1>${farFromHome[2]}</h1>`
+        // var farFromHome =["Isaya","Reggie","Carmen"]
+        // for (var index = 0; index < farFromHome.length; index++){
+        //     console.log( farFromHome [index])
+        //     display.innerHTML += `<h1>${farFromHome[index]}</h1>`
+        // }
+    </script>
+</body>
+
+</html>
